@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-10**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-12**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-12**.
 
 ## Contents
 
@@ -31,8 +31,10 @@ Every protocol entry links to its specification, repository, licence and release
 - [Which payment providers support purchases by AI agents?](https://www.agentic-commerce.sh/en/guides/payment-providers-for-agent-purchases/) - Card networks and payment providers for agent purchases compared.
 - [How can a shop tell approved shopping agents from bots?](https://www.agentic-commerce.sh/en/guides/tell-shopping-agents-from-bots/) - Web Bot Auth and how a shop recognises approved agents.
 - [Agentic commerce statistics 2026: What do the numbers show?](https://www.agentic-commerce.sh/en/guides/agentic-commerce-statistics/) - Key figures with source and date.
+- [Agentic Commerce Compass](https://www.agentic-commerce.sh/en/compass/) · Compare protocol deployments, agents and adoption with linked sources.
 - [Glossary](https://www.agentic-commerce.sh/en/glossary/) - Agentic commerce terms from A to Z.
 - [AI Bestseller List](https://www.agentic-commerce.sh/en/ai-bestseller-list/) - Which retailers AI assistants name for purchase questions, measured monthly.
+- [State of Agentic Commerce](https://www.agentic-commerce.sh/en/research/) - Monthly launch data, source overlap across four assistants, reusable charts and eight retailer case studies.
 - [Agentic commerce tracker](https://www.agentic-commerce.sh/en/tracker/) - Launches, pilots and rules by company, route and status.
 
 ## Protocols
@@ -52,7 +54,7 @@ Every protocol entry links to its specification, repository, licence and release
 | **AP2** · Agent Payments Protocol | Released · 0.2.0 | [Spec](https://ap2-protocol.org/) | [Repo](https://github.com/google-agentic-commerce/AP2) | Apache-2.0 | [Profile](https://www.agentic-commerce.sh/en/protocols/ap2/) |
 | **Visa TAP** · Trusted Agent Protocol | Documented · Official sample | [Spec](https://developer.visa.com/docs/trusted-agent-protocol/trusted-agent-protocol-specifications) | [Repo](https://github.com/visa/trusted-agent-protocol) | Visa Developer Center Terms and TAP Product Terms; not licensed under MIT or Apache. | [Profile](https://www.agentic-commerce.sh/en/protocols/tap/) |
 | **Verifiable Intent** · Verifiable Intent | Draft v0.1 · Reference SDK alpha | [Spec](https://verifiableintent.dev/) | [Repo](https://github.com/agent-intent/verifiable-intent) | Apache-2.0 | [Profile](https://www.agentic-commerce.sh/en/protocols/verifiable-intent/) |
-| **Poppy** · Personal Agent Protocol | Published draft 0.1 · Draft 0.2 in progress | [Spec](https://personalagentprotocol.org/docs/spec) | [Repo](https://github.com/personal-agent-protocol/personal-agent-protocol) | Apache-2.0 for the specification and documentation; trademarks, logos and design are excluded. Datalayer community SDKs: BSD-3-Clause. | [Profile](https://www.agentic-commerce.sh/en/protocols/poppy/) |
+| **Poppy** · Personal Agent Protocol | Released · 1.0 | [Spec](https://personalagentprotocol.org/docs/1.0/spec) | [Repo](https://github.com/personal-agent-protocol/personal-agent-protocol) | Apache-2.0 for the specification and documentation; trademarks, logos and design are excluded. Datalayer community SDKs: BSD-3-Clause. | [Profile](https://www.agentic-commerce.sh/en/protocols/poppy/) |
 | **PACT** · Personal Agent Consent & Trust | Early project · A2A extension | [Spec](https://openpactprotocol.org/) | [Repo](https://github.com/openpactprotocol/openpactprotocol) | Apache-2.0 | [Profile](https://www.agentic-commerce.sh/en/protocols/pact/) |
 
 ### Machine payments
@@ -280,6 +282,9 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-11** · [Amex Offers in ChatGPT: the card offer now shows up in the conversation](https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-offers-chatgpt-integration/) · [Analysis](https://www.agentic-commerce.sh/en/news/amex-offers-chatgpt-plugin-merchant-offers/)
+- **2026-12-11** · [Bain: nearly half of AI shoppers use it to hunt for deals, and agents only recommend prices they can see](https://www.prnewswire.com/news-releases/85-billion-in-black-friday-cyber-monday-sales-show-that-value-seeking-has-gone-mainstream-this-holiday-seasonbain--company-302964808.html) · [Analysis](https://www.agentic-commerce.sh/en/news/bain-holiday-report-ai-price-comparison-all-in-price/)
+- **2026-12-11** · [x402 and stablecoins: on Black Friday, shopping agents paid by card](https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027) · [Analysis](https://www.agentic-commerce.sh/en/news/x402-stablecoins-ai-agent-payments-cards/)
 - **2026-12-10** · [ChatGPT Images gets a Shop button: custom gifts ordered straight from the chat](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-images-shop-custom-merchandise/)
 - **2026-12-10** · [Google brings UCP checkout to YouTube ads: buying straight from the TV](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/) · [Analysis](https://www.agentic-commerce.sh/en/news/google-ucp-checkout-youtube-ads-merchants/)
 - **2026-12-10** · [NRF and PwC launch Trusted Agentic Commerce Initiative: US retailers want a say in the rules](https://nrf.com/media-center/press-releases/nrf-launches-trusted-agentic-commerce-initiative-to-promote-responsible-innovation) · [Analysis](https://www.agentic-commerce.sh/en/news/nrf-trusted-agentic-commerce-initiative-pwc-retailers/)
