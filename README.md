@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-12**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-12**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-12**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-13**.
 
 ## Contents
 
@@ -282,9 +282,11 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-13** · [UCP now requires HTTPS for product images, links and checkout addresses](https://github.com/Universal-Commerce-Protocol/ucp/pull/1176) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-https-required-product-images-links-checkout/)
 - **2026-12-11** · [Amex Offers in ChatGPT: the card offer now shows up in the conversation](https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-offers-chatgpt-integration/) · [Analysis](https://www.agentic-commerce.sh/en/news/amex-offers-chatgpt-plugin-merchant-offers/)
 - **2026-12-11** · [Bain: nearly half of AI shoppers use it to hunt for deals, and agents only recommend prices they can see](https://www.prnewswire.com/news-releases/85-billion-in-black-friday-cyber-monday-sales-show-that-value-seeking-has-gone-mainstream-this-holiday-seasonbain--company-302964808.html) · [Analysis](https://www.agentic-commerce.sh/en/news/bain-holiday-report-ai-price-comparison-all-in-price/)
 - **2026-12-11** · [x402 and stablecoins: on Black Friday, shopping agents paid by card](https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027) · [Analysis](https://www.agentic-commerce.sh/en/news/x402-stablecoins-ai-agent-payments-cards/)
+- **2026-12-10** · [Shopware Agentic Commerce gets a Meta catalog feed: sold-out products stay in, checkout stays out](https://github.com/shopware/agentic-commerce/pull/405) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-agentic-commerce-meta-catalog-feed-template/)
 - **2026-12-10** · [ChatGPT Images gets a Shop button: custom gifts ordered straight from the chat](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-images-shop-custom-merchandise/)
 - **2026-12-10** · [Google brings UCP checkout to YouTube ads: buying straight from the TV](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/) · [Analysis](https://www.agentic-commerce.sh/en/news/google-ucp-checkout-youtube-ads-merchants/)
 - **2026-12-10** · [NRF and PwC launch Trusted Agentic Commerce Initiative: US retailers want a say in the rules](https://nrf.com/media-center/press-releases/nrf-launches-trusted-agentic-commerce-initiative-to-promote-responsible-innovation) · [Analysis](https://www.agentic-commerce.sh/en/news/nrf-trusted-agentic-commerce-initiative-pwc-retailers/)
