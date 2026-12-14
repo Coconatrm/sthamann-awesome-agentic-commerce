@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-12**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-13**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-14**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-14**.
 
 ## Contents
 
@@ -62,7 +62,7 @@ Every protocol entry links to its specification, repository, licence and release
 | Protocol | Status | Specification | Source | Licence | Profile |
 | --- | --- | --- | --- | --- | --- |
 | **x402** · x402 Payment Protocol | Specification family v2 | [Spec](https://x402.org/) | [Repo](https://github.com/x402-foundation/x402) | Apache-2.0 | [Profile](https://www.agentic-commerce.sh/en/protocols/x402/) |
-| **MPP** · Machine Payments Protocol | Active project · IETF draft expired | [Spec](https://mpp.dev/) | [Repo](https://github.com/tempoxyz/mpp-specs) | Repository specifications: CC0 1.0; repository tooling: MIT OR Apache-2.0. IETF documents follow IETF Trust rules; SDKs use their respective package licences. | [Profile](https://www.agentic-commerce.sh/en/protocols/mpp/) |
+| **MPP** · Machine Payments Protocol | Active draft · HTTP Payment | [Spec](https://mpp.dev/) | [Repo](https://github.com/tempoxyz/mpp-specs) | Repository specifications: CC0 1.0; repository tooling: MIT OR Apache-2.0. IETF documents follow IETF Trust rules; SDKs use their respective package licences. | [Profile](https://www.agentic-commerce.sh/en/protocols/mpp/) |
 | **L402** · Lightning based API payments and authentication | Specification with published JavaScript SDKs | [Spec](https://github.com/lightninglabs/L402) | [Repo](https://github.com/lightninglabs/L402) | L402sdk: MIT OR Apache-2.0. Terms for the specification and other implementations are in their respective repositories. | [Profile](https://www.agentic-commerce.sh/en/protocols/l402/) |
 | **ATXP** · Agent Transaction Protocol | SDKs and integrations | [Spec](https://github.com/atxp-dev) | [Repo](https://github.com/atxp-dev/sdk) | MIT for SDK and integration packages; separate service terms apply to the hosted service. | [Profile](https://www.agentic-commerce.sh/en/protocols/atxp/) |
 
@@ -282,6 +282,8 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-14** · [UCP PHP SDK 1.0.0-rc1: Shopware’s Agentic Commerce branch now runs on the first release candidate](https://github.com/shopware/agentic-commerce/pull/486) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-ucp-php-sdk-1-0-0-rc1-release-candidate/)
+- **2026-12-13** · [UCP defines bundles: how a shopping agent reads a kit in the cart without counting it twice](https://github.com/Universal-Commerce-Protocol/ucp/pull/976) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-bundles-nested-line-items-parent-id/)
 - **2026-12-13** · [UCP now requires HTTPS for product images, links and checkout addresses](https://github.com/Universal-Commerce-Protocol/ucp/pull/1176) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-https-required-product-images-links-checkout/)
 - **2026-12-11** · [Amex Offers in ChatGPT: the card offer now shows up in the conversation](https://www.americanexpress.com/en-us/newsroom/technology-innovation/amex-offers-chatgpt-integration/) · [Analysis](https://www.agentic-commerce.sh/en/news/amex-offers-chatgpt-plugin-merchant-offers/)
 - **2026-12-11** · [Bain: nearly half of AI shoppers use it to hunt for deals, and agents only recommend prices they can see](https://www.prnewswire.com/news-releases/85-billion-in-black-friday-cyber-monday-sales-show-that-value-seeking-has-gone-mainstream-this-holiday-seasonbain--company-302964808.html) · [Analysis](https://www.agentic-commerce.sh/en/news/bain-holiday-report-ai-price-comparison-all-in-price/)
