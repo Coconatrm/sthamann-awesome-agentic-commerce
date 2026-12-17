@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-14**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-15**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-14**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-17**.
 
 ## Contents
 
@@ -282,6 +282,13 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-17** · [Shopware and A2CN put two AI agents at the negotiating table](https://a2cn.io/case-studies/shopware) · [Analysis](https://www.agentic-commerce.sh/en/news/a2cn-shopware-ai-agents-negotiate/)
+- **2026-12-17** · [UCP pins shopping links to a release and makes room for WebMCP](https://github.com/Universal-Commerce-Protocol/ucp/pull/793) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-shopping-permalink-version-webmcp/)
+- **2026-12-16** · [BrightEdge: ChatGPT has almost stopped linking to Amazon, while Walmart holds a quarter of citations](https://www.brightedge.com/resources/research-reports/amazon-walmart-ai-search) · [Analysis](https://www.agentic-commerce.sh/en/news/brightedge-amazon-chatgpt-citations-walmart/)
+- **2026-12-16** · [Phia: visits from Claude and Gemini show up almost entirely as “direct” in web analytics](https://www.prnewswire.com/news-releases/phia-launches-phia-intelligence-debuting-with-a-report-on-how-ai-assistants-drove-holiday-shopping-302968612.html) · [Analysis](https://www.agentic-commerce.sh/en/news/phia-dark-ai-shopping-traffic-claude-gemini/)
+- **2026-12-16** · [Naver launches Bird, an AI agent that shops and books across its Korean services](https://www.navercorp.com/media/pressReleasesDetail?seq=10035002) · [Analysis](https://www.agentic-commerce.sh/en/news/naver-bird-ai-agent-shopping-korea/)
+- **2026-12-16** · [Sign in with Claude: users can now create accounts straight from the chat](https://claude.com/resources/articles/connect-plugins-with-claude-account) · [Analysis](https://www.agentic-commerce.sh/en/news/sign-in-with-claude-plugins-merchants/)
+- **2026-12-15** · [Meta Muse launches in India with 17 services, and Razorpay plans to plug in 5,000+ brands at once](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/) · [Analysis](https://www.agentic-commerce.sh/en/news/meta-muse-india-launch-shop-by-razorpay/)
 - **2026-12-15** · [Google Cloud shows Gemini shopping agents on 12 retailer sites, from Macy’s to Allegro](https://www.prnewswire.com/news-releases/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey-302967382.html) · [Analysis](https://www.agentic-commerce.sh/en/news/google-cloud-gemini-shopping-agent-retailers/)
 - **2026-12-14** · [Google’s new Gemini agent waits for the deal, then checks out with Google Pay](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) · [Analysis](https://www.agentic-commerce.sh/en/news/google-gemini-agent-google-pay-checkout-ucp/)
 - **2026-12-14** · [UCP PHP SDK 1.0.0-rc1: Shopware’s Agentic Commerce branch now runs on the first release candidate](https://github.com/shopware/agentic-commerce/pull/486) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-ucp-php-sdk-1-0-0-rc1-release-candidate/)
